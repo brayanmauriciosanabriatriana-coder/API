@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="nombre"></p>
+    <p id="rol"></p>
+    <p id="activo"></p>
+
+    <script>
+        fetch("http://localhost:3000/usuario")
+        .then(res => res.json())
+        .then(data => {
+  document.getElementById("nombre").innerText = "nombre: " + data.nombre;
+  document.getElementById("rol").innerText = "rol: " + data.rol;
+  document.getElementById("activo").innerText = "activo: " + data.activo;
+     });
+    </script>
+</body>
+</html>
