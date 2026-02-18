@@ -5,6 +5,7 @@ http.createServer((req, res) => {
             nombre: "Bryan",
             rol: "Ingeniero",
             activo: true
+            
         };
     
 const data = JSON.stringify(usuario);
